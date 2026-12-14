@@ -1,0 +1,217 @@
+{
+  "semantics": [
+    {
+      "label": "Meáin",
+      "fields": [
+        {
+          "label": "Cineál",
+          "description": "Meáin roghnacha le taispeáint os cionn na ceiste."
+        },
+        {
+          "label": "Díchumasaigh zúmáil íomhánna"
+        }
+      ]
+    },
+    {
+      "label": "Cur síos ar an tasc",
+      "default": "Cuir isteach na focail atá ar lár",
+      "description": "Treoir ina mínítear don úsáideoir an chaoi leis an tasc a fhreagairt."
+    },
+    {
+      "label": "Blocanna téacs",
+      "entity": "bloc téacs",
+      "field": {
+        "label": "Líne téacs",
+        "placeholder": "Is é Baile Átha Cliath príomhchathair *na hÉireann*.",
+        "important": {
+          "description": "<ul><li>Cuirtear bearnaí isteach trí réiltín (*) a chur roimh an bhfocal/nath ceart agus ina dhiaidh.</li><li>Deighiltear freagraí malartacha le tulslais (/).</li><li>Féadtar leid téacsúil a chur leis, trí idirstad (:) a chur roimh an leid.</li></ul>",
+          "example": "Is féidir ábhar H5P a chur in eagar le *brabhsálaí/brabhsálaí gréasáin:Rud a úsáideann tú gach lá*."
+        }
+      }
+    },
+    {
+      "label": "Aiseolas iomlán",
+      "fields": [
+        {
+          "widgets": [
+            {
+              "label": "Réamhshocrú"
+            }
+          ],
+          "label": "Sainmhínigh aiseolas saincheaptha d'aon raon scóranna",
+          "description": "Cliceáil an cnaipe \"Cuir raon leis\" leis an méid raonta atá uait a chur leis. Sampla: 0-20% Drochscór, 21-91% Meánscór, 91-100% An-Scór!",
+          "entity": "raon",
+          "field": {
+            "fields": [
+              {
+                "label": "Raon scóranna"
+              },
+              {},
+              {
+                "label": "Aiseolas do raon sainmhínithe scóranna",
+                "placeholder": "Scríobh aiseolas"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "Téacs don chnaipe \"Taispeáin freagra\"",
+      "default": "Taispeáin freagra"
+    },
+    {
+      "label": "Téacs don chnaipe \"Atriail\"",
+      "default": "Atriail"
+    },
+    {
+      "label": "Téacs don chnaipe \"Seiceáil\"",
+      "default": "Seiceáil"
+    },
+    {
+      "label": "Téacs don chnaipe \"Cuir isteach\"",
+      "default": "Cuir isteach"
+    },
+    {
+      "label": "Téacs don teachtaireacht \"Níor líonadh\"",
+      "default": "Líon na bearnaí ar fad leis an bhfreagra a fheiceáil"
+    },
+    {
+      "label": "Téacs don teachtaireacht \"Tá ':ans' ceart\"",
+      "default": "Tá ':ans' ceart"
+    },
+    {
+      "label": "Téacs don teachtaireacht \"Tá ':ans' mícheart\"",
+      "default": "Tá ':ans' mícheart"
+    },
+    {
+      "label": "Téacs don teachtaireacht \"Ceart\"",
+      "default": "Ceart"
+    },
+    {
+      "label": "Téacs don teachtaireacht \"Mícheart\"",
+      "default": "Mícheart"
+    },
+    {
+      "label": "Lipéad teicneolaíochta cúnta don fhreagra",
+      "default": "Freagra ceart:"
+    },
+    {
+      "label": "Lipéad teicneolaíochta cúnta don réimse ionchuir",
+      "description": "Úsáid @num agus @total leis an uimhir cloze reatha agus an uimhir cloze iomlán a athchur",
+      "default": "Ionchur folamh @num as @total"
+    },
+    {
+      "label": "Lipéad teicneolaíochta cúnta le cur in iúl go bhfuil leid nasctha le hionchur",
+      "default": "Leid ar fáil"
+    },
+    {
+      "label": "Lipéad deilbhín leide",
+      "default": "Leid"
+    },
+    {
+      "label": "Socruithe iompraíochta.",
+      "description": "Ligfear duit trí na roghanna seo iompar an tasc a rialú.",
+      "fields": [
+        {
+          "label": "Cumasaigh \"Atriail\""
+        },
+        {
+          "label": "Ceadaigh \"Atriail\" fiú má bhíonn gach freagra ceart"
+        },
+        {
+          "label": "Cumasaigh cnaipe \"Taispeáin freagra\""
+        },
+        {
+          "label": "Cumasaigh cnaipe \"Seiceáil\""
+        },
+        {
+          "label": "Seiceáil freagraí go huathoibríoch tar éis a gcur isteach"
+        },
+        {
+          "label": "Cásíogair",
+          "description": "Cinntítear go gcaithfidh ionchur an úsáideora teacht go díreach leis an bhfreagra."
+        },
+        {
+          "label": "Éiligh go bhfreagraítear gach réimse sula dtaispeántar an freagra"
+        },
+        {
+          "label": "Cuir réimsí ionchuir ar línte aonaracha"
+        },
+        {
+          "label": "Taispeáin dialóg dheimhnithe ar \"Seiceáil\"",
+          "description": "Ní réitíonn an rogha seo leis an rogha \"Seiceáil freagraí go huathoibríoch tar éis a gcur isteach\""
+        },
+        {
+          "label": "Taispeáin dialóg dheimhnithe ar \"Atriail\""
+        },
+        {
+          "label": "Glac le mionbhotúin litrithe",
+          "description": "Má ghníomhachtaítear, glacfar le freagra a bhfuil mionbhotúin litrithe ann mar fhreagra ceart (3-9 carachtar: 1 botún litrithe, níos mó ná 9 carachtar: 2 botún litrithe)"
+        }
+      ]
+    },
+    {
+      "label": "Dialóg deimhniú seiceála",
+      "fields": [
+        {
+          "label": "Téacs ceannteidil",
+          "default": "Críochnaigh ?"
+        },
+        {
+          "label": "Téacs coirp",
+          "default": "An bhfuil tú cinnte gur mhaith leat críochnú ?"
+        },
+        {
+          "label": "Lipéad cnaipe cealaithe",
+          "default": "Cealaigh"
+        },
+        {
+          "label": "Lipéad cnaipe deimhnithe",
+          "default": "Críochnaigh"
+        }
+      ]
+    },
+    {
+      "label": "Dialóg deimhniú atrialach",
+      "fields": [
+        {
+          "label": "Téacs ceannteidil",
+          "default": "Atriail ?"
+        },
+        {
+          "label": "Téacs coirp",
+          "default": "An bhfuil tú cinnte gur mhaith leat é a atriail ?"
+        },
+        {
+          "label": "Lipéad cnaipe cealaithe",
+          "default": "Cealaigh"
+        },
+        {
+          "label": "Lipéad cnaipe deimhnithe",
+          "default": "Deimhnigh"
+        }
+      ]
+    },
+    {
+      "label": "Léiriú téacsúil ar an mbarra scórála dóibh siúd atá ag úsáid téacs go teanga",
+      "default": "Fuair tú :num as :total pointe"
+    },
+    {
+      "label": "Cur síos teicneolaíochta cúnta don chnaipe \"Seiceáil\"",
+      "default": "Seiceáil na freagraí. Marcálfar na freagraí mar 'ceart', 'mícheart', nó 'gan freagra'."
+    },
+    {
+      "label": "Cur síos teicneolaíochta cúnta don chnaipe \"Taispeáin freagra\"",
+      "default": "Taispeáin an freagra. Marcálfar an tasc leis an bhfreagra ceart."
+    },
+    {
+      "label": "Cur síos teicneolaíochta cúnta don chnaipe \"Atriail\"",
+      "default": "Atriail an tasc. Athshocraigh gach freagra agus tosaigh an tasc arís ón tús."
+    },
+    {
+      "label": "Cur síos teicneolaíochta cúnta do thosú tasc",
+      "default": "Modh seiceála"
+    }
+  ]
+}
