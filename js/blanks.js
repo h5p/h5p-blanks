@@ -485,11 +485,7 @@ H5P.Blanks = (function ($, Question) {
    */
   Blanks.prototype.toggleButtonVisibility = function (state) {
     // The show solutions button is hidden if all answers are correct
-    var allCorrect = (this.getScore() === this.getMaxScore());
-    if (this.params.behaviour.autoCheck && allCorrect) {
-      // We are viewing the solutions
-      state = STATE_FINISHED;
-    }
+    const allCorrect = (this.getScore() === this.getMaxScore());
 
     if (this.params.behaviour.enableSolutionsButton) {
       if (state === STATE_CHECKING && !allCorrect) {
@@ -501,10 +497,11 @@ H5P.Blanks = (function ($, Question) {
     }
 
     if (this.params.behaviour.enableRetry) {
-      const shouldHide = allCorrect && !this.params.behaviour.allowRetryIfCorrect;
-      const shouldShow = !shouldHide && (state !== STATE_ONGOING);
+      const showTryAgain =
+        (state === STATE_CHECKING && (!allCorrect || this.params.behaviour.allowRetryIfCorrect)) ||
+        state === STATE_SHOWING_SOLUTION;
 
-      if (shouldShow) {
+      if (showTryAgain) {
         this.showButton('try-again');
       }
       else {
@@ -804,7 +801,7 @@ H5P.Blanks = (function ($, Question) {
     this.setFeedback(scoreText, score, maxScore, this.params.scoreBarLabel);
 
     if (score === maxScore) {
-      this.toggleButtonVisibility(STATE_FINISHED);
+      this.toggleButtonVisibility(STATE_CHECKING);
     }
   };
 
