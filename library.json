@@ -29,12 +29,6 @@
     },
     {
       "path": "js/cloze.js"
-    },
-    {
-      "path": "@legacy/js/blanks.js"
-    },
-    {
-      "path": "@legacy/js/cloze.js"
     }
   ],
   "preloadedDependencies": [
