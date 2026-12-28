@@ -18,9 +18,6 @@
   "preloadedCss": [
     {
       "path": "css/blanks.css"
-    },
-    {
-      "path": "@legacy/css/blanks.css"
     }
   ],
   "preloadedJs": [
